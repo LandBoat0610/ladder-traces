@@ -1,0 +1,17 @@
+Lean (version 4.12.0, aarch64-unknown-linux-gnu, commit dc2533473114, Release)
+'Ladders.full_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladders.one_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladders.synchronize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladders.not_stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladders.no_cofinal_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladders.large_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladders.uniform_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ladders.no_read_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.push_ultra' does not depend on any axioms
+'Projection.push_complete' does not depend on any axioms
+'Projection.push_fine' does not depend on any axioms
+'Projection.push_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Projection.push_concentrates' does not depend on any axioms
+'Projection.trace_formula' does not depend on any axioms
+PASS: both files elaborated; 14 selected dependency reports checked.
+Scope: abstract combinatorics and projection only; see FORMALIZATION.md.
